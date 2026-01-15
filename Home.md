@@ -8,7 +8,7 @@ The **eLandCare app** — often referred to simply as **elandcare** or **elandca
 - Compare existing interventions with recommended conservation bundles.  
 - Collaborate with land users (farmers) to enhance productivity while protecting natural resources.  
 
-By integrating **forestry data** with **GIS workflows**, eLandCare strengthens evidence‑based planning and supports sustainable land care. Looking ahead, the app can also contribute to Ethiopia’s **Green Legacy Initiative (GLI)**, extending its impact from farm‑level interventions to national reforestation and ecological restoration programs.
+By integrating **forestry data** with **GIS workflows**, eLandCare strengthens evidence‑based planning and supports sustainable land care. Looking ahead, the app can also contribute to Ethiopia’s **Green Legacy Initiative (GLI)**, reforestation, and ecological restoration programs.
 
 ---
 
