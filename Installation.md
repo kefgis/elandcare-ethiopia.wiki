@@ -1,5 +1,3 @@
-# Installation
-
 ## Android
 1. Download the latest APK: [eLandCare v1.0.8](https://github.com/kefgis/elandcare-ethiopia/releases/download/1.0.8/eLandCare-v1.0.8.apk).
 2. On your device, go to **Settings → Security → Enable “Install from unknown sources.”**
