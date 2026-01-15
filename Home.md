@@ -20,6 +20,5 @@ By integrating **forestry data** with **GIS workflows**, eLandCare strengthens e
 - [Privacy Policy](Privacy-Policy)
 - [Acknowledgments](Acknowledgments)
 - [Developers & Validators](Developers-Validators)
-- [Ongoing and Planned Extensions of eLandCare](Ongoing and Planned Extensions of eLandCare)
-
+- [Ongoing and Planned Extensions of eLandCare](Ongoing-and-Planned-Extensions-of-eLandCare)
 
