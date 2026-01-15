@@ -1,0 +1,8 @@
+- [Installation](Installation)
+- [Features](Features)
+- [Target Users](Target-Users)
+- [Downloads](Downloads)
+- [Privacy Policy](Privacy-Policy)
+- [Acknowledgments](Acknowledgments)
+- [Developers & Validators](Developers-Validators)
+- [Ongoing and Planned Extensions of eLandCare](Ongoing-and-Planned-Extensions-of-eLandCare)
