@@ -1,5 +1,3 @@
-# Features
-
 - **Streamlined field data collection:** agro-ecology, land use, slope, soil depth, soil type, drainage, gully presence.
 - **Ecological zone identification tool** with interactive map exploration.
 - **Automated conservation recommendations** based on user-input site conditions.
