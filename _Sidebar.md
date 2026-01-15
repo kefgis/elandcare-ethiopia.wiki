@@ -6,3 +6,4 @@
 - [Acknowledgments](Acknowledgments)
 - [Developers & Validators](Developers-Validators)
 - [Ongoing and Planned Extensions of eLandCare](Ongoing-and-Planned-Extensions-of-eLandCare)
+- [Contact](Contact)
