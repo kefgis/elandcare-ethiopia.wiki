@@ -1,5 +1,3 @@
-# Downloads
-
 ### App
 ➡️ [Download eLandCare v1.0.8](https://github.com/kefgis/elandcare-ethiopia/releases/download/1.0.8/eLandCare-v1.0.8.apk)
 
