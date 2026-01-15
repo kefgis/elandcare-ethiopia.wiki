@@ -1,5 +1,3 @@
-# Developers & Validators
-
 **Initiated and Conceptualized by:**
 - Amare Haileslassie (IWMI)
 - Wolde Mekuria (IWMI)
