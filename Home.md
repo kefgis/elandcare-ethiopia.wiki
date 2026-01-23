@@ -1,4 +1,5 @@
-![Wiki Visits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Fkefgis%2Felandcare-ethiopia%2Fwiki&title=Wiki%20Visits&icon=tree.svg&icon_color=%23E7E7E7&title_bg=%23555555&count_bg=%2379C83D&edge_flat=false)
+![Wiki Visits](https://img.shields.io/badge/Wiki_Visits-123-green?style=flat-square&logo=github)
+
 
 
 # 🌱 Welcome to eLandCare
