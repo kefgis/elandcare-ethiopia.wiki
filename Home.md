@@ -7,8 +7,10 @@ The **eLandCare app** — often referred to simply as **elandcare** or **elandca
 - Identify appropriate conservation actions using the Ethiopia Soil and Water Conservation field guide.  
 - Compare existing interventions with recommended conservation bundles.  
 - Collaborate with land users (farmers) to enhance productivity while protecting natural resources.  
+- By integrating **forestry data** with **GIS workflows**, eLandCare strengthens evidence‑based planning and supports sustainable land care. Looking ahead, the app can also contribute to Ethiopia’s **Green Legacy Initiative (GLI)**, reforestation, and ecological restoration programs.
+---
 
-By integrating **forestry data** with **GIS workflows**, eLandCare strengthens evidence‑based planning and supports sustainable land care. Looking ahead, the app can also contribute to Ethiopia’s **Green Legacy Initiative (GLI)**, reforestation, and ecological restoration programs.
+![Wiki Visits](https://img.shields.io/endpoint?url=https://kefgis.github.io/elandcare-ethiopia/wiki-count.json)
 
 ---
 
@@ -22,6 +24,6 @@ By integrating **forestry data** with **GIS workflows**, eLandCare strengthens e
 - [Developers & Validators](Developers-Validators)
 - [Ongoing and Planned Extensions of eLandCare](Ongoing-and-Planned-Extensions-of-eLandCare)
 - [Contact](Contact)
-![Wiki Visits](https://img.shields.io/endpoint?url=https://kefgis.github.io/elandcare-ethiopia/wiki-count.json)
+
 
 
