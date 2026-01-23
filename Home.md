@@ -10,7 +10,7 @@ The **eLandCare app** — often referred to simply as **elandcare** or **elandca
 - By integrating **forestry data** with **GIS workflows**, eLandCare strengthens evidence‑based planning and supports sustainable land care. Looking ahead, the app can also contribute to Ethiopia’s **Green Legacy Initiative (GLI)**, reforestation, and ecological restoration programs.
 ---
 
-![Wiki Visits](https://img.shields.io/endpoint?url=https://kefgis.github.io/elandcare-ethiopia/wiki-count.json)
+![Wiki Visits](https://img.shields.io/endpoint?url=https://kefgis.github.io/elandcare-ethiopia/wiki-count.json&cacheSeconds=30)
 
 ---
 
