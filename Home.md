@@ -1,4 +1,5 @@
-![Wiki Visits](https://img.shields.io/badge/Wiki_Visits-123-green?style=flat-square&logo=github)
+![Wiki Visits](https://img.shields.io/endpoint?url=https://your-server.com/wiki-count.json)
+
 
 
 
