@@ -11,6 +11,18 @@ The **eLandCare app** — often referred to simply as **elandcare** or **elandca
 ---
 
 ![Wiki Visits](https://img.shields.io/endpoint?url=https://kefgis.github.io/elandcare-ethiopia/wiki-count.json&cacheSeconds=30&v=2)
+
+## 📊 Wiki Visits
+
+<p>Visits: <span id="counter">loading...</span></p>
+
+<script src="https://api.countapi.xyz/hit/kefgis/elandcare-ethiopia/wiki?callback=updateCounter"></script>
+<script>
+function updateCounter(result) {
+  document.getElementById("counter").innerText = result.value;
+}
+</script>
+
 ---
 
 ## 📂 Wiki Contents
