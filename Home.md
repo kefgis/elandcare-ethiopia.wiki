@@ -1,3 +1,5 @@
+![Wiki Visits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https://github.com/kefgis/elandcare-ethiopia/wiki&title=Wiki%20Visits&icon=github.svg&icon_color=%23ffffff&title_bg=%2321222D&count_bg=%230D1117&edge_flat=false)
+
 # 🌱 Welcome to eLandCare
 
 **Your guide to smart choices for soil and water conservation.**
