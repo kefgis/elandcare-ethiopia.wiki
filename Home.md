@@ -12,6 +12,7 @@ The **eLandCare app** — often referred to simply as **elandcare** or **elandca
 ---
 
 ## 📂 Wiki Contents
+- [📱 Direct Mobile Download](https://github.com/kefgis/elandcare-ethiopia/releases/download/1.0.8/eLandCare-v1.0.8.apk)
 - [Installation](Installation)
 - [Features](Features)
 - [Target Users](Target-Users)
@@ -21,6 +22,3 @@ The **eLandCare app** — often referred to simply as **elandcare** or **elandca
 - [Developers & Validators](Developers-Validators)
 - [Ongoing and Planned Extensions of eLandCare](Ongoing-and-Planned-Extensions-of-eLandCare)
 - [Contact](Contact)
-
-
-
