@@ -2,7 +2,7 @@
 
 **Your guide to smart choices for soil and water conservation.**
 
-The **eLandCare app** — often referred to simply as **elandcare** or **elandcare‑et** — is a mobile decision‑support tool designed for professionals in **agriculture, forestry, and land management**. It delivers **site‑specific soil and water conservation recommendations** based on field observations, enabling users to:
+The **eLandCare app** - often referred to simply as **elandcare** or **elandcare‑et** — is a mobile decision‑support tool designed for professionals in **agriculture, forestry, and land management**. It delivers **site‑specific soil and water conservation recommendations** based on field observations, enabling users to:
 
 - Identify appropriate conservation actions using the Ethiopia Soil and Water Conservation field guide.  
 - Compare existing interventions with recommended conservation bundles.  
