@@ -13,7 +13,7 @@ The **eLandCare app** - often referred to simply as **elandcare** or **elandcare
 
 ## 📂 Wiki Contents
 - [📱 Direct Mobile Download](https://github.com/kefgis/elandcare-ethiopia/releases/download/1.0.8/eLandCare-v1.0.8.apk)
-- [📱 Direct Mobile Download New V 2](https://github.com/kefgis/elandcare-ethiopia/releases/download/v2.2/eLandCare-v2.2.apk)
+- [📱 Direct Mobile Download New V 2](https://github.com/kefgis/elandcare-ethiopia/releases/download/V2.2/eLandCare-v2.2.apk)
 
 - [Installation](Installation)
 - [Features](Features)
