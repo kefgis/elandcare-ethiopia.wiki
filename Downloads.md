@@ -8,7 +8,7 @@
 
 ## 📖 Manuals
 
-- ➡️ **[Download User Manual](https://github.com/kefgis/elandcare-ethiopia/blob/main/docs/figures/eLandCare%20User%20Manual2006V07.pdf?raw=true)**  
-- ➡️ **[Open User Manual](https://github.com/kefgis/elandcare-ethiopia/blob/main/docs/figures/eLandCare%20User%20Manual2006V07.pdf)**  
+➡️ **[Download User Manual](https://github.com/kefgis/elandcare-ethiopia/blob/main/docs/figures/eLandCare%20User%20Manual2006V07.pdf?raw=true)**  
+➡️ **[Open User Manual](https://github.com/kefgis/elandcare-ethiopia/blob/main/docs/figures/eLandCare%20User%20Manual2006V07.pdf)**  
 
 This is the official user manual for the **eLandCare application**.
