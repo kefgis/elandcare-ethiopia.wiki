@@ -1,14 +1,14 @@
-### App
+## 📱 App
 
-➡️ [Download eLandCare v2.4](https://github.com/kefgis/elandcare-ethiopia/releases/download/V2.2/eLandCare-v2.4.apk)
+➡️ **[Download eLandCare v2.4](https://github.com/kefgis/elandcare-ethiopia/releases/download/V2.2/eLandCare-v2.4.apk)**  
 
+*Tip: On Android, you may need to enable “Install from unknown sources” in **Settings → Security**.*
 
-*Tip: On Android, you may need to enable "Install from unknown sources" in Settings.*
+---
 
-### Manuals
-➡️ [*Download*: eLandCare User Manual](https://github.com/kefgis/elandcare-ethiopia/blob/main/docs/figures/eLandCare%20User%20Manual2006V07.pdf?raw=true)
+## 📖 Manuals
 
-➡️ [*Open*: eLandCare User Manual](https://github.com/kefgis/elandcare-ethiopia/blob/main/docs/figures/eLandCare%20User%20Manual2006V07.pdf)
+- ➡️ **[Download User Manual](https://github.com/kefgis/elandcare-ethiopia/blob/main/docs/figures/eLandCare%20User%20Manual2006V07.pdf?raw=true)**  
+- ➡️ **[Open User Manual](https://github.com/kefgis/elandcare-ethiopia/blob/main/docs/figures/eLandCare%20User%20Manual2006V07.pdf)**  
 
-This is the official user manual for the eLandCare application.
-
+This is the official user manual for the **eLandCare application**.
