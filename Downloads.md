@@ -6,6 +6,6 @@
 *Tip: On Android, you may need to enable "Install from unknown sources" in Settings.*
 
 ### Manuals
-➡️ [Download: eLandCare User Manual](https://github.com/user-attachments/files/30277558/eLandCare.User.Manual2006.pdf)
+➡️ [Download: eLandCare User Manual](https://github.com/kefgis/elandcare-ethiopia/blob/main/eLandCare%20User%20Manual20251006.pdf)
 This is the official user manual for the eLandCare application.
 
